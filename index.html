@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GPT Supercharged Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --bg: #ffffff;
+      --soft: #f9fafb;
+      --accent: #10a37f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(860px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+
+    header {
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+    }
+
+    h2 {
+      margin: 34px 0 10px;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+
+    p,
+    li {
+      color: var(--text);
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .summary {
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--soft);
+    }
+
+    a {
+      color: #0f766e;
+    }
+
+    code {
+      padding: 2px 5px;
+      border-radius: 5px;
+      background: #eef2f7;
+      font-size: 0.92em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>GPT Supercharged Privacy Policy</h1>
+      <p class="muted">Effective date: May 24, 2026</p>
+    </header>
+
+    <section class="summary">
+      <p><strong>Short version:</strong> GPT Supercharged runs locally in your browser on ChatGPT pages. It reads the current ChatGPT conversation only to show a prompt navigator and export selected prompt-answer pairs as PDFs. It does not sell data, serve ads, track users across websites, or send your conversation content to the developer or any third-party analytics service.</p>
+    </section>
+
+    <h2>What the extension does</h2>
+    <p>GPT Supercharged is a Chrome extension that adds a right-side prompt navigator to ChatGPT conversations. It helps users jump between prompts in long conversations and export a selected prompt with its corresponding ChatGPT answer as a PDF.</p>
+
+    <h2>Information the extension accesses</h2>
+    <p>When you use the extension on <code>chatgpt.com</code> or <code>chat.openai.com</code>, it may access the visible ChatGPT conversation content and same-origin ChatGPT conversation data needed to list prompts, navigate to prompts, and export selected prompt-answer content.</p>
+    <p>The extension does not intentionally access pages outside the ChatGPT domains listed in its Chrome extension manifest.</p>
+
+    <h2>How information is used</h2>
+    <p>Conversation content is used only to provide the extension's user-facing features:</p>
+    <ul>
+      <li>Detect and list user prompts in the right-side navigator.</li>
+      <li>Navigate to a selected prompt in the current conversation.</li>
+      <li>Track the currently visible prompt while scrolling.</li>
+      <li>Export the selected prompt and answer as a local PDF file.</li>
+    </ul>
+
+    <h2>Data sharing</h2>
+    <p>The extension does not sell, rent, or transfer user data to advertising platforms, data brokers, analytics providers, or other third parties.</p>
+    <p>The extension does not send your ChatGPT conversation content to the developer's servers. PDF generation and downloads are performed locally by Chrome extension APIs in your browser.</p>
+
+    <h2>Data storage</h2>
+    <p>The extension may use Chrome extension storage only for local extension preferences, such as panel state. It does not store your ChatGPT conversation history on external servers.</p>
+    <p>PDF files are saved only when you choose to export content, and they are saved to your browser's configured downloads location.</p>
+
+    <h2>Permissions</h2>
+    <p>The extension requests permissions only to support its features:</p>
+    <ul>
+      <li><code>storage</code>: stores local extension preferences.</li>
+      <li><code>tabs</code>: creates a temporary background tab for PDF generation.</li>
+      <li><code>downloads</code>: saves the generated PDF file.</li>
+      <li><code>debugger</code>: uses Chrome's browser-provided print-to-PDF capability for the temporary export tab.</li>
+      <li><code>chatgpt.com</code> and <code>chat.openai.com</code> host permissions: runs the navigator only on ChatGPT pages.</li>
+    </ul>
+
+    <h2>Remote code and analytics</h2>
+    <p>The extension does not load remote JavaScript, does not use remote analytics scripts, and does not inject ads or affiliate links.</p>
+
+    <h2>Limited Use statement</h2>
+    <p>The extension's use of user data is limited to providing and improving its single purpose: ChatGPT prompt navigation and selected prompt-answer PDF export. The extension does not use user data for personalized advertising, credit-worthiness, unrelated profiling, or sale to third parties.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>This privacy policy may be updated if the extension's functionality or data handling changes. The effective date at the top of this page will be updated when material changes are made.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions, contact the developer through the support contact listed on the Chrome Web Store listing.</p>
+  </main>
+</body>
+</html>

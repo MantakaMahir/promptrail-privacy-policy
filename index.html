@@ -113,13 +113,12 @@
     <p>The extension does not send your ChatGPT conversation content to the developer's servers. PDF generation and downloads are performed locally by Chrome extension APIs in your browser.</p>
 
     <h2>Data storage</h2>
-    <p>The extension may use Chrome extension storage only for local extension preferences, such as panel state. It does not store your ChatGPT conversation history on external servers.</p>
+    <p>The extension does not store your ChatGPT conversation history on external servers.</p>
     <p>PDF files are saved only when you choose to export content, and they are saved to your browser's configured downloads location.</p>
 
     <h2>Permissions</h2>
     <p>The extension requests permissions only to support its features:</p>
     <ul>
-      <li><code>storage</code>: stores local extension preferences.</li>
       <li><code>tabs</code>: creates a temporary background tab for PDF generation.</li>
       <li><code>downloads</code>: saves the generated PDF file.</li>
       <li><code>debugger</code>: uses Chrome's browser-provided print-to-PDF capability for the temporary export tab.</li>
